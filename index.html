@@ -31,17 +31,22 @@
   .lang-btn.active{background:#f0ede8;color:#1a1a18;font-weight:500}
 
   .posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
-  .post{background:#fff;border:1px solid #e8e6e0;border-radius:12px;padding:1.25rem}
+  .post{background:#fff;border:1px solid #e8e6e0;border-radius:12px;padding:1.25rem;transition:border-color 0.15s}
+  .post a{display:block;color:inherit;text-decoration:none}
+  .post:hover{border-color:#c8c5bf}
   .tag{display:inline-block;font-size:11px;padding:2px 9px;border-radius:6px;margin-bottom:10px;font-weight:500}
   .tag-science{background:#e1f5ee;color:#085041}
   .tag-tech{background:#f0ede8;color:#5a5a57}
   .tag-society{background:#eeedfe;color:#3c3489}
   .tag-health{background:#e1f5ee;color:#085041}
   .tag-access{background:#e6f1fb;color:#0c447c}
+  .tag-neuro{background:#fef3e1;color:#7a4f00}
   .post h3{font-size:14px;font-weight:500;line-height:1.45;margin-bottom:8px}
   .post p{font-size:13px;color:#6b6b67;line-height:1.6}
   .post-meta{display:flex;align-items:center;gap:6px;margin-top:12px;font-size:11px;color:#9a9a96}
   .channel{background:#f5f4f0;padding:2px 7px;border-radius:5px}
+  .read-more{font-size:11px;color:#9a9a96;margin-top:8px;display:flex;align-items:center;gap:3px}
+  .read-more::after{content:'→'}
 
   .exp-item{margin-bottom:1.5rem}
   .exp-item:last-child{margin-bottom:0}
@@ -114,55 +119,88 @@
 
   <div id="posts-ru" class="posts">
     <div class="post">
-      <span class="tag tag-society">Society</span>
-      <h3>«Свинка Пеппа» хочет клонировать голоса детей-актёров</h3>
-      <p>Hasbro внесла в контракты детей-актёров пункт о праве использовать их голоса для ИИ без ограничений. Отказ подписать — потеря роли. Почти тысяча человек подписали открытое письмо против.</p>
-      <div class="post-meta"><span class="channel">Hi, AI · @hiaimedia</span>&nbsp;·&nbsp;46.9K views</div>
+      <a href="https://t.me/hiaimedia/3361" target="_blank" rel="noopener">
+        <span class="tag tag-society">Society</span>
+        <h3>«Свинка Пеппа» хочет клонировать голоса детей-актёров</h3>
+        <p>Hasbro внесла в контракты детей-актёров пункт о праве использовать их голоса для ИИ без ограничений. Отказ подписать — потеря роли. Почти тысяча человек подписали открытое письмо против.</p>
+        <div class="post-meta"><span class="channel">Hi, AI · @hiaimedia</span>&nbsp;·&nbsp;46.9K views</div>
+        <div class="read-more">Read on Telegram </div>
+      </a>
     </div>
     <div class="post">
-      <span class="tag tag-health">Health</span>
-      <h3>ИИ нашёл скрытые побочки Оземпика в 400 тыс. постах Reddit</h3>
-      <p>Исследователи проанализировали опыт 70 тыс. пользователей за пять лет. Среди неожиданных побочных эффектов — нарушения цикла и хроническая усталость, которые почти не фигурируют в клинических испытаниях.</p>
-      <div class="post-meta"><span class="channel">Hi, AI · @hiaimedia</span>&nbsp;·&nbsp;79.9K views</div>
+      <a href="https://t.me/hiaimedia/3272" target="_blank" rel="noopener">
+        <span class="tag tag-health">Health</span>
+        <h3>ИИ нашёл скрытые побочки Оземпика в 400 тыс. постах Reddit</h3>
+        <p>Исследователи проанализировали опыт 70 тыс. пользователей за пять лет. Среди неожиданных побочных эффектов — нарушения цикла и хроническая усталость, которые почти не фигурируют в клинических испытаниях.</p>
+        <div class="post-meta"><span class="channel">Hi, AI · @hiaimedia</span>&nbsp;·&nbsp;79.9K views</div>
+        <div class="read-more">Read on Telegram </div>
+      </a>
     </div>
     <div class="post">
-      <span class="tag tag-tech">Tech · Culture</span>
-      <h3>Астронавты полетят на Луну в костюмах от Prada</h3>
-      <p>Prada представила внутренний слой скафандра для миссии Artemis IV. Костюм охлаждает тело через вентиляционные трубки прямо в ткани. Космический туризм становится индустрией для люксового сегмента.</p>
-      <div class="post-meta"><span class="channel">Hi, AI · @hiaimedia</span>&nbsp;·&nbsp;92.3K views</div>
+      <a href="https://t.me/hiaimedia/3317" target="_blank" rel="noopener">
+        <span class="tag tag-tech">Tech · Culture</span>
+        <h3>Астронавты полетят на Луну в костюмах от Prada</h3>
+        <p>Prada представила внутренний слой скафандра для миссии Artemis IV. Костюм охлаждает тело через вентиляционные трубки прямо в ткани. Космический туризм становится индустрией для люксового сегмента.</p>
+        <div class="post-meta"><span class="channel">Hi, AI · @hiaimedia</span>&nbsp;·&nbsp;92.3K views</div>
+        <div class="read-more">Read on Telegram </div>
+      </a>
     </div>
     <div class="post">
-      <span class="tag tag-tech">Tech · History</span>
-      <h3>C++: The Documentary — фильм про язык, на котором работает половина мира</h3>
-      <p>В 2025 году на C++ писало около 16 млн программистов. В центре фильма — история Бьёрна Страуструпа, начавшего писать «C with Classes» в Bell Labs в 1979 году.</p>
-      <div class="post-meta"><span class="channel">Hi, AI · @hiaimedia</span>&nbsp;·&nbsp;98.1K views</div>
+      <a href="https://t.me/hiaimedia/3288" target="_blank" rel="noopener">
+        <span class="tag tag-tech">Tech · History</span>
+        <h3>C++: The Documentary — фильм про язык, на котором работает половина мира</h3>
+        <p>В 2025 году на C++ писало около 16 млн программистов. В центре фильма — история Бьёрна Страуструпа, начавшего писать «C with Classes» в Bell Labs в 1979 году.</p>
+        <div class="post-meta"><span class="channel">Hi, AI · @hiaimedia</span>&nbsp;·&nbsp;98.1K views</div>
+        <div class="read-more">Read on Telegram </div>
+      </a>
     </div>
     <div class="post">
-      <span class="tag tag-society">Society</span>
-      <h3>Поколение Альфа встречается с ИИ-девушками</h3>
-      <p>20% мальчиков 12–16 лет знают сверстника, который встречается с ИИ-ботом. Главный риск — привычка к диалогу без компромиссов, влияющая на реальные навыки общения.</p>
-      <div class="post-meta"><span class="channel">Нейрограмотность</span>&nbsp;·&nbsp;6K views</div>
+      <a href="https://t.me/edu4telegram/2166" target="_blank" rel="noopener">
+        <span class="tag tag-society">Society</span>
+        <h3>Поколение Альфа встречается с ИИ-девушками</h3>
+        <p>20% мальчиков 12–16 лет знают сверстника, который встречается с ИИ-ботом. Главный риск — привычка к диалогу без компромиссов, влияющая на реальные навыки общения.</p>
+        <div class="post-meta"><span class="channel">Нейрограмотность</span>&nbsp;·&nbsp;6K views</div>
+        <div class="read-more">Read on Telegram </div>
+      </a>
     </div>
     <div class="post">
-      <span class="tag tag-tech">Robotics</span>
-      <h3>Говорящего робота-поводыря для незрячих показали в Китае</h3>
-      <p>Компания Amap разработала четвероногого робота Tutu, который ведёт полноценный диалог и предсказывает поведение пешеходов. Живых собак-поводырей мало и они дорого стоят — робот может закрыть этот разрыв.</p>
-      <div class="post-meta"><span class="channel">Нейрограмотность</span>&nbsp;·&nbsp;5.3K views</div>
+      <a href="https://t.me/edu4telegram/2188" target="_blank" rel="noopener">
+        <span class="tag tag-neuro">Robotics</span>
+        <h3>Говорящего робота-поводыря для незрячих показали в Китае</h3>
+        <p>Компания Amap разработала четвероногого робота Tutu, который ведёт полноценный диалог и предсказывает поведение пешеходов. Живых собак-поводырей мало и они дорого стоят — робот может закрыть этот разрыв.</p>
+        <div class="post-meta"><span class="channel">Нейрограмотность</span>&nbsp;·&nbsp;5.3K views</div>
+        <div class="read-more">Read on Telegram </div>
+      </a>
     </div>
   </div>
 
   <div id="posts-en" class="posts hidden">
     <div class="post">
-      <span class="tag tag-science">Neuroscience</span>
-      <h3>Scientists sustain life in donor brains for drug testing</h3>
-      <p>U.S. startup Bexorg developed BrainEx, a system that keeps human brain tissue metabolically active for up to 24 hours after death. The platform has already run tests on more than 700 brains for Parkinson's and Alzheimer's research.</p>
-      <div class="post-meta"><span class="channel">Hi, AI EN · @hiaimediaen</span></div>
+      <a href="https://t.me/hiaimediaen/2539" target="_blank" rel="noopener">
+        <span class="tag tag-science">Neuroscience</span>
+        <h3>Brains from dead donors are being used to test new drugs</h3>
+        <p>U.S. startup Bexorg developed BrainEx — a system that keeps human brain tissue metabolically active for up to 24 hours after death. The platform has already run tests on more than 700 brains. Today, 95–99% of CNS drugs fail in clinical trials; the human brain model could change that.</p>
+        <div class="post-meta"><span class="channel">Hi, AI EN · @hiaimediaen</span></div>
+        <div class="read-more">Read on Telegram </div>
+      </a>
     </div>
     <div class="post">
-      <span class="tag tag-access">Accessibility</span>
-      <h3>Korean scientists created rings that translate sign language into text</h3>
-      <p>Seven wireless WRSLT rings track finger movements and convert gestures into text with a 0.1–0.3 second delay. Recognition accuracy reached 88.3% in tests with no calibration required.</p>
-      <div class="post-meta"><span class="channel">Hi, AI EN · @hiaimediaen</span></div>
+      <a href="https://t.me/hiaimediaen/2608" target="_blank" rel="noopener">
+        <span class="tag tag-access">Accessibility</span>
+        <h3>Researchers are building a brain-controlled exoskeleton with full sensory feedback</h3>
+        <p>KAIST launched a project to develop a brain-to-robot interface letting people control robotic limbs with their thoughts in real time — and feel sensations back through artificial skin. Expected to be completed by 2032.</p>
+        <div class="post-meta"><span class="channel">Hi, AI EN · @hiaimediaen</span></div>
+        <div class="read-more">Read on Telegram </div>
+      </a>
+    </div>
+    <div class="post">
+      <a href="https://t.me/hiaimediaen/2647" target="_blank" rel="noopener">
+        <span class="tag tag-society">Society & Law</span>
+        <h3>In China, game accounts and skins can now be inherited</h3>
+        <p>Chinese courts have started recognizing digital assets — game accounts, in-game items, Bitcoin, domain names — as legitimate property. In one case, a widow won a virtual knife worth $7,350. There is still no dedicated law governing digital inheritance, even in China.</p>
+        <div class="post-meta"><span class="channel">Hi, AI EN · @hiaimediaen</span></div>
+        <div class="read-more">Read on Telegram </div>
+      </a>
     </div>
   </div>
 </section>
